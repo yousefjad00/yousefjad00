@@ -13,6 +13,7 @@
 - **Project Management**: Scope, planning, priorities, change requests and coordination with developers.
 - **Quality Assurance**: Manual testing, UAT, bug reports and data validation.
 - **Inventory & Cost Control**: Purchasing, stock counts, product costing, cash control and pricing.
+- **Business Management**: Finance, pricing, sales, customer service and strategy, studied in the 3-in-1 Marketing Diploma: MBA Essentials (2026).
 - **Data & AI**: Python, SQL and machine learning, plus AI tools such as Claude Code.
 - **Marketing & Creative**: Campaign planning, media budgets, brand identity and video direction.
 
