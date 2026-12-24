@@ -6,9 +6,15 @@
 
 ---
 
-### I turn daily business operations into clear ERP requirements, then test every release against them.
+### 🦊 I turn daily business operations into clear ERP requirements and test every release against them, with hands-on operations experience since 2022. My core competencies include:
 
-My focus is ERP systems: sales, purchasing, inventory, accounting, HR and permissions, and how they affect each other. I learned operations from the floor up, starting in restaurants in 2022 and moving into management.
+- **Operations Management**: Shift scheduling, SOPs, quality control, delivery and team leadership.
+- **Business Analysis**: Requirements, business rules, process mapping and acceptance criteria for ERP and POS systems.
+- **Project Management**: Scope, planning, priorities, change requests and coordination with developers.
+- **Quality Assurance**: Manual testing, UAT, bug reports and data validation.
+- **Inventory & Cost Control**: Purchasing, stock counts, product costing, cash control and pricing.
+- **Data & AI**: Python, SQL and machine learning, plus AI tools such as Claude Code.
+- **Marketing & Creative**: Campaign planning, media budgets, brand identity and video direction.
 
 ---
 
