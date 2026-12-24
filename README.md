@@ -12,41 +12,6 @@ My focus is ERP systems: sales, purchasing, inventory, accounting, HR and permis
 
 ---
 
-### 🏢 Main Project: Custom ERP + POS System
-
-**Product Owner & Business Analyst**, February 2026 to present. Engineered by [Eslam Wael](https://github.com/SolomDev00).
-
-A web system that runs orders, shifts, delivery, inventory, accounting, HR and quality in one place, replacing an older desktop program. The goal: every movement of money has an account behind it, and the work does not stop when the owner is away.
-
-| Area | What I defined |
-|---|---|
-| **Orders & Inventory** | The full order lifecycle, from entry to delivery, and what each cancellation, return or remake does to stock and waste. |
-| **Cash & Accounting** | How discounts, service charges, delivery fees, refunds and courier settlements affect the drawer and the accounts, up to shift closing. |
-| **HR & Payroll** | The full employee lifecycle: shifts, fingerprint attendance, overtime, leave, advances, payroll and end of service. |
-| **Permissions** | Role-based access with exceptions per employee, and manager approval for sensitive actions. |
-| **Business Rules** | Rules kept in settings, with effective dates and an audit log, instead of fixed in the code. |
-| **Project Management** | Scope, priorities and numbered change requests, each one followed until the fix is verified. |
-| **Quality Assurance** | Manual testing of each release, bug reports with actual vs. expected results, and 62,000+ rows checked across 44 tables. |
-
-I also compared the system's logic with Foodics and Oracle Simphony.
-
----
-
-#### 🧩 Mini Projects
-
-<sub>Smaller projects of my own, where my part is the thinking behind them. I find the problem, define the scope and rules, plan the work and test the result. AI coding tools write the code under my direction.</sub>
-
-| <sub>Project</sub> | <sub>The problem</sub> | <sub>What I defined</sub> |
-|---|---|---|
-| <sub>**Income & Expense System**</sub> | <sub>A restaurant's money, stock and staff records need to agree with each other.</sub> | <sub>One desktop system for expenses, suppliers, inventory, attendance and point of sale, with an audit log of changes.</sub> |
-| <sub>**KitchenPulse**</sub> | <sub>By the time a late order is noticed, it is too late to act.</sub> | <sub>The prediction is made the moment an order reaches the kitchen. "Late" means over 35 minutes: the 50 a delivery customer accepts, minus a 15-minute ride.</sub> |
-| <sub>**Khotta**</sub> | <sub>A study plan falls apart after the first missed session.</sub> | <sub>An offline Android planner that moves missed sessions by itself, gives more time to closer exams and rings a real alarm for every item.</sub> |
-| <sub>**Exhibition Map**</sub> | <sub>Organizers need to find any team quickly on a floor of 60 projects.</sub> | <sub>A searchable 3D map of the hall, filled from a CSV file.</sub> |
-| <sub>**NovaStat Lab**</sub> | <sub>Statistics tools give the answer without showing how they got it.</sub> | <sub>Import a file, then see the charts, every formula worked out and a report.</sub> |
-| <sub>**MatrixLab** (group project)</sub> | <sub>Matrix operations are hard to picture on paper.</sub> | <sub>Each operation applied to an image, step by step.</sub> |
-
----
-
 ### 🎓 Education & Certificates
 
 - **Data Science**, Faculty of Artificial Intelligence, Horus University (expected 2028)
