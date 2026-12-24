@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Yousef Jad, Operations Director, Business Analyst and Project Manager. A transit map with three lines: operations, analysis and projects, and data">
 </p>
 
-<h3 align="center">Operations Director | Business Analyst & Project Manager | ERP Systems</h3>
+<h3 align="center">Operations Director | Business Analyst & Project Manager | ERP Systems & Data Science</h3>
 
 ---
 
