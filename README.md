@@ -18,15 +18,6 @@
 
 ---
 
-### 🎓 Education & Certificates
-
-- **Data Science**, Faculty of Artificial Intelligence, Horus University (expected 2028)
-- [**Cloud Computing Fundamentals**](https://www.credly.com/badges/5bea6e88-d47d-44e8-95b0-0b4541e661d5), IBM SkillsBuild (2026)
-- **3-in-1 Marketing Diploma: MBA Essentials**, Dr. Ehab Mesallum (2026). Covers finance, HR, operations, inventory, pricing, sales, customer service and strategy.
-- **Event Organizer Certificate**, IEEE Horus Student Branch (2024)
-
----
-
 ### 🛠 Skills & Tools
 
 #### 🧭 **Project Management**
