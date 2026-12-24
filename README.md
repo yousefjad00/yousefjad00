@@ -197,6 +197,7 @@ I write the brief and the script, and direct the visuals, the voice and the edit
 #### 🎨 **Creative Tools**
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat)
 ![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)
 ![EffectCraft](https://img.shields.io/badge/EffectCraft-5F3DC4?style=flat)
 ![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
